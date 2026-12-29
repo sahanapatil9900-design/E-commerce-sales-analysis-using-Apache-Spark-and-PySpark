@@ -1,0 +1,65 @@
+{
+ "training_length": [
+  {
+   "iterations": 10,
+   "train_auc": 0.7453,
+   "test_auc": 0.7442
+  },
+  {
+   "iterations": 20,
+   "train_auc": 0.7525,
+   "test_auc": 0.7433
+  },
+  {
+   "iterations": 40,
+   "train_auc": 0.7621,
+   "test_auc": 0.7427
+  },
+  {
+   "iterations": 60,
+   "train_auc": 0.7734,
+   "test_auc": 0.735
+  },
+  {
+   "iterations": 100,
+   "train_auc": 0.7937,
+   "test_auc": 0.7223
+  },
+  {
+   "iterations": 200,
+   "train_auc": 0.8479,
+   "test_auc": 0.6926
+  },
+  {
+   "iterations": 400,
+   "train_auc": 0.9284,
+   "test_auc": 0.6597
+  }
+ ],
+ "network_depth": [
+  {
+   "layers": "13-2",
+   "weights": 28,
+   "train_auc": 0.7533,
+   "test_auc": 0.7474
+  },
+  {
+   "layers": "13-32-2",
+   "weights": 514,
+   "train_auc": 0.7571,
+   "test_auc": 0.7461
+  },
+  {
+   "layers": "13-32-16-2",
+   "weights": 1010,
+   "train_auc": 0.7526,
+   "test_auc": 0.7443
+  },
+  {
+   "layers": "13-32-16-8-2",
+   "weights": 1130,
+   "train_auc": 0.7525,
+   "test_auc": 0.7433
+  }
+ ]
+}

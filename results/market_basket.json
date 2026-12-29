@@ -1,0 +1,658 @@
+{
+ "baskets": 16445,
+ "frequent_itemsets": 493,
+ "rules": 93,
+ "product_rules": [
+  {
+   "IfBought": "SMALL MARSHMALLOWS PINK BOWL",
+   "AlsoBuys": "SMALL DOLLY MIX DESIGN ORANGE BOWL",
+   "SupportPct": 2.03,
+   "ConfidencePct": 77.9,
+   "Lift": 25.2
+  },
+  {
+   "IfBought": "SMALL DOLLY MIX DESIGN ORANGE BOWL",
+   "AlsoBuys": "SMALL MARSHMALLOWS PINK BOWL",
+   "SupportPct": 2.03,
+   "ConfidencePct": 65.6,
+   "Lift": 25.2
+  },
+  {
+   "IfBought": "WOODEN STAR CHRISTMAS SCANDINAVIAN",
+   "AlsoBuys": "WOODEN HEART CHRISTMAS SCANDINAVIAN",
+   "SupportPct": 2.24,
+   "ConfidencePct": 77.0,
+   "Lift": 24.9
+  },
+  {
+   "IfBought": "WOODEN HEART CHRISTMAS SCANDINAVIAN",
+   "AlsoBuys": "WOODEN STAR CHRISTMAS SCANDINAVIAN",
+   "SupportPct": 2.24,
+   "ConfidencePct": 72.3,
+   "Lift": 24.9
+  },
+  {
+   "IfBought": "GREEN REGENCY TEACUP AND SAUCER + ROSES REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "PINK REGENCY TEACUP AND SAUCER",
+   "SupportPct": 2.97,
+   "ConfidencePct": 70.0,
+   "Lift": 16.6
+  },
+  {
+   "IfBought": "PINK REGENCY TEACUP AND SAUCER + ROSES REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "GREEN REGENCY TEACUP AND SAUCER",
+   "SupportPct": 2.97,
+   "ConfidencePct": 90.2,
+   "Lift": 16.0
+  },
+  {
+   "IfBought": "PINK REGENCY TEACUP AND SAUCER + GREEN REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "ROSES REGENCY TEACUP AND SAUCER",
+   "SupportPct": 2.97,
+   "ConfidencePct": 85.3,
+   "Lift": 14.8
+  },
+  {
+   "IfBought": "PINK REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "GREEN REGENCY TEACUP AND SAUCER",
+   "SupportPct": 3.48,
+   "ConfidencePct": 82.4,
+   "Lift": 14.6
+  },
+  {
+   "IfBought": "GREEN REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "PINK REGENCY TEACUP AND SAUCER",
+   "SupportPct": 3.48,
+   "ConfidencePct": 61.6,
+   "Lift": 14.6
+  },
+  {
+   "IfBought": "DOLLY GIRL LUNCH BOX",
+   "AlsoBuys": "SPACEBOY LUNCH BOX",
+   "SupportPct": 2.59,
+   "ConfidencePct": 60.9,
+   "Lift": 14.3
+  },
+  {
+   "IfBought": "SPACEBOY LUNCH BOX",
+   "AlsoBuys": "DOLLY GIRL LUNCH BOX",
+   "SupportPct": 2.59,
+   "ConfidencePct": 60.8,
+   "Lift": 14.3
+  },
+  {
+   "IfBought": "ROSES REGENCY TEACUP AND SAUCER + REGENCY CAKESTAND 3 TIER",
+   "AlsoBuys": "GREEN REGENCY TEACUP AND SAUCER",
+   "SupportPct": 2.16,
+   "ConfidencePct": 78.9,
+   "Lift": 14.0
+  },
+  {
+   "IfBought": "GREEN REGENCY TEACUP AND SAUCER + REGENCY CAKESTAND 3 TIER",
+   "AlsoBuys": "ROSES REGENCY TEACUP AND SAUCER",
+   "SupportPct": 2.16,
+   "ConfidencePct": 79.1,
+   "Lift": 13.7
+  },
+  {
+   "IfBought": "PINK REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "ROSES REGENCY TEACUP AND SAUCER",
+   "SupportPct": 3.29,
+   "ConfidencePct": 78.0,
+   "Lift": 13.5
+  },
+  {
+   "IfBought": "ROSES REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "PINK REGENCY TEACUP AND SAUCER",
+   "SupportPct": 3.29,
+   "ConfidencePct": 56.9,
+   "Lift": 13.5
+  },
+  {
+   "IfBought": "STRAWBERRY CHARLOTTE BAG",
+   "AlsoBuys": "WOODLAND CHARLOTTE BAG",
+   "SupportPct": 2.27,
+   "ConfidencePct": 55.7,
+   "Lift": 13.5
+  },
+  {
+   "IfBought": "WOODLAND CHARLOTTE BAG",
+   "AlsoBuys": "STRAWBERRY CHARLOTTE BAG",
+   "SupportPct": 2.27,
+   "ConfidencePct": 55.2,
+   "Lift": 13.5
+  },
+  {
+   "IfBought": "GARDENERS KNEELING PAD CUP OF TEA",
+   "AlsoBuys": "GARDENERS KNEELING PAD KEEP CALM",
+   "SupportPct": 3.27,
+   "ConfidencePct": 72.2,
+   "Lift": 13.3
+  },
+  {
+   "IfBought": "GARDENERS KNEELING PAD KEEP CALM",
+   "AlsoBuys": "GARDENERS KNEELING PAD CUP OF TEA",
+   "SupportPct": 3.27,
+   "ConfidencePct": 60.3,
+   "Lift": 13.3
+  },
+  {
+   "IfBought": "CHARLOTTE BAG PINK POLKADOT",
+   "AlsoBuys": "STRAWBERRY CHARLOTTE BAG",
+   "SupportPct": 2.18,
+   "ConfidencePct": 54.0,
+   "Lift": 13.2
+  },
+  {
+   "IfBought": "STRAWBERRY CHARLOTTE BAG",
+   "AlsoBuys": "CHARLOTTE BAG PINK POLKADOT",
+   "SupportPct": 2.18,
+   "ConfidencePct": 53.4,
+   "Lift": 13.2
+  },
+  {
+   "IfBought": "GREEN REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "ROSES REGENCY TEACUP AND SAUCER",
+   "SupportPct": 4.24,
+   "ConfidencePct": 75.1,
+   "Lift": 13.0
+  },
+  {
+   "IfBought": "ROSES REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "GREEN REGENCY TEACUP AND SAUCER",
+   "SupportPct": 4.24,
+   "ConfidencePct": 73.4,
+   "Lift": 13.0
+  },
+  {
+   "IfBought": "CHARLOTTE BAG PINK POLKADOT",
+   "AlsoBuys": "RED RETROSPOT CHARLOTTE BAG",
+   "SupportPct": 2.89,
+   "ConfidencePct": 71.4,
+   "Lift": 13.0
+  },
+  {
+   "IfBought": "RED RETROSPOT CHARLOTTE BAG",
+   "AlsoBuys": "CHARLOTTE BAG PINK POLKADOT",
+   "SupportPct": 2.89,
+   "ConfidencePct": 52.7,
+   "Lift": 13.0
+  },
+  {
+   "IfBought": "CHARLOTTE BAG PINK POLKADOT",
+   "AlsoBuys": "WOODLAND CHARLOTTE BAG",
+   "SupportPct": 2.15,
+   "ConfidencePct": 53.2,
+   "Lift": 12.9
+  },
+  {
+   "IfBought": "WOODLAND CHARLOTTE BAG",
+   "AlsoBuys": "CHARLOTTE BAG PINK POLKADOT",
+   "SupportPct": 2.15,
+   "ConfidencePct": 52.2,
+   "Lift": 12.9
+  },
+  {
+   "IfBought": "JUMBO BAG PEARS",
+   "AlsoBuys": "JUMBO BAG APPLES",
+   "SupportPct": 2.26,
+   "ConfidencePct": 67.9,
+   "Lift": 12.7
+  },
+  {
+   "IfBought": "WOODLAND CHARLOTTE BAG",
+   "AlsoBuys": "CHARLOTTE BAG SUKI DESIGN",
+   "SupportPct": 2.51,
+   "ConfidencePct": 60.9,
+   "Lift": 12.5
+  },
+  {
+   "IfBought": "CHARLOTTE BAG SUKI DESIGN",
+   "AlsoBuys": "WOODLAND CHARLOTTE BAG",
+   "SupportPct": 2.51,
+   "ConfidencePct": 51.7,
+   "Lift": 12.5
+  },
+  {
+   "IfBought": "STRAWBERRY CHARLOTTE BAG",
+   "AlsoBuys": "RED RETROSPOT CHARLOTTE BAG",
+   "SupportPct": 2.78,
+   "ConfidencePct": 68.0,
+   "Lift": 12.4
+  },
+  {
+   "IfBought": "RED RETROSPOT CHARLOTTE BAG",
+   "AlsoBuys": "STRAWBERRY CHARLOTTE BAG",
+   "SupportPct": 2.78,
+   "ConfidencePct": 50.7,
+   "Lift": 12.4
+  },
+  {
+   "IfBought": "HOT WATER BOTTLE I AM SO POORLY",
+   "AlsoBuys": "CHOCOLATE HOT WATER BOTTLE",
+   "SupportPct": 2.3,
+   "ConfidencePct": 59.8,
+   "Lift": 12.1
+  },
+  {
+   "IfBought": "STRAWBERRY CHARLOTTE BAG",
+   "AlsoBuys": "CHARLOTTE BAG SUKI DESIGN",
+   "SupportPct": 2.39,
+   "ConfidencePct": 58.5,
+   "Lift": 12.0
+  },
+  {
+   "IfBought": "CHARLOTTE BAG PINK POLKADOT",
+   "AlsoBuys": "CHARLOTTE BAG SUKI DESIGN",
+   "SupportPct": 2.3,
+   "ConfidencePct": 57.0,
+   "Lift": 11.7
+  },
+  {
+   "IfBought": "ALARM CLOCK BAKELIKE IVORY",
+   "AlsoBuys": "ALARM CLOCK BAKELIKE RED",
+   "SupportPct": 2.06,
+   "ConfidencePct": 65.4,
+   "Lift": 11.6
+  },
+  {
+   "IfBought": "WOODLAND CHARLOTTE BAG",
+   "AlsoBuys": "RED RETROSPOT CHARLOTTE BAG",
+   "SupportPct": 2.61,
+   "ConfidencePct": 63.3,
+   "Lift": 11.5
+  },
+  {
+   "IfBought": "ALARM CLOCK BAKELIKE GREEN",
+   "AlsoBuys": "ALARM CLOCK BAKELIKE RED",
+   "SupportPct": 3.4,
+   "ConfidencePct": 64.4,
+   "Lift": 11.4
+  },
+  {
+   "IfBought": "VINTAGE HEADS AND TAILS CARD GAME",
+   "AlsoBuys": "VINTAGE SNAP CARDS",
+   "SupportPct": 2.02,
+   "ConfidencePct": 60.5,
+   "Lift": 11.4
+  },
+  {
+   "IfBought": "ALARM CLOCK BAKELIKE RED",
+   "AlsoBuys": "ALARM CLOCK BAKELIKE GREEN",
+   "SupportPct": 3.4,
+   "ConfidencePct": 60.4,
+   "Lift": 11.4
+  },
+  {
+   "IfBought": "CHARLOTTE BAG SUKI DESIGN",
+   "AlsoBuys": "RED RETROSPOT CHARLOTTE BAG",
+   "SupportPct": 2.88,
+   "ConfidencePct": 59.2,
+   "Lift": 10.8
+  },
+  {
+   "IfBought": "RED RETROSPOT CHARLOTTE BAG",
+   "AlsoBuys": "CHARLOTTE BAG SUKI DESIGN",
+   "SupportPct": 2.88,
+   "ConfidencePct": 52.5,
+   "Lift": 10.8
+  },
+  {
+   "IfBought": "ALARM CLOCK BAKELIKE PINK",
+   "AlsoBuys": "ALARM CLOCK BAKELIKE RED",
+   "SupportPct": 2.38,
+   "ConfidencePct": 59.9,
+   "Lift": 10.6
+  },
+  {
+   "IfBought": "ALARM CLOCK BAKELIKE PINK",
+   "AlsoBuys": "ALARM CLOCK BAKELIKE GREEN",
+   "SupportPct": 2.12,
+   "ConfidencePct": 53.4,
+   "Lift": 10.1
+  },
+  {
+   "IfBought": "PAPER CHAIN KIT VINTAGE CHRISTMAS",
+   "AlsoBuys": "PAPER CHAIN KIT 50'S CHRISTMAS",
+   "SupportPct": 3.25,
+   "ConfidencePct": 67.4,
+   "Lift": 10.0
+  },
+  {
+   "IfBought": "LUNCH BAG VINTAGE LEAF DESIGN",
+   "AlsoBuys": "LUNCH BAG APPLE DESIGN",
+   "SupportPct": 2.04,
+   "ConfidencePct": 53.9,
+   "Lift": 9.7
+  },
+  {
+   "IfBought": "LUNCH BAG  BLACK SKULL. + LUNCH BAG RED RETROSPOT",
+   "AlsoBuys": "LUNCH BAG PINK POLKADOT",
+   "SupportPct": 2.1,
+   "ConfidencePct": 57.1,
+   "Lift": 9.4
+  },
+  {
+   "IfBought": "JUMBO BAG PEARS",
+   "AlsoBuys": "JUMBO BAG VINTAGE DOILY",
+   "SupportPct": 2.12,
+   "ConfidencePct": 63.9,
+   "Lift": 9.3
+  },
+  {
+   "IfBought": "LUNCH BAG DOLLY GIRL DESIGN",
+   "AlsoBuys": "LUNCH BAG SPACEBOY DESIGN",
+   "SupportPct": 2.1,
+   "ConfidencePct": 57.4,
+   "Lift": 9.1
+  },
+  {
+   "IfBought": "JUMBO BAG VINTAGE LEAF",
+   "AlsoBuys": "JUMBO BAG VINTAGE DOILY",
+   "SupportPct": 2.93,
+   "ConfidencePct": 59.4,
+   "Lift": 8.7
+  },
+  {
+   "IfBought": "JUMBO SHOPPER VINTAGE RED PAISLEY + JUMBO BAG RED RETROSPOT",
+   "AlsoBuys": "JUMBO STORAGE BAG SUKI",
+   "SupportPct": 2.32,
+   "ConfidencePct": 58.5,
+   "Lift": 8.6
+  },
+  {
+   "IfBought": "WOODEN FRAME ANTIQUE WHITE",
+   "AlsoBuys": "WOODEN PICTURE FRAME WHITE FINISH",
+   "SupportPct": 3.17,
+   "ConfidencePct": 55.9,
+   "Lift": 8.6
+  },
+  {
+   "IfBought": "LUNCH BAG PINK POLKADOT + LUNCH BAG RED RETROSPOT",
+   "AlsoBuys": "LUNCH BAG  BLACK SKULL.",
+   "SupportPct": 2.1,
+   "ConfidencePct": 62.7,
+   "Lift": 8.5
+  },
+  {
+   "IfBought": "JUMBO BAG WOODLAND ANIMALS",
+   "AlsoBuys": "JUMBO STORAGE BAG SUKI",
+   "SupportPct": 2.58,
+   "ConfidencePct": 57.8,
+   "Lift": 8.5
+  },
+  {
+   "IfBought": "JUMBO STORAGE BAG SUKI + JUMBO BAG RED RETROSPOT",
+   "AlsoBuys": "JUMBO BAG PINK POLKADOT",
+   "SupportPct": 2.42,
+   "ConfidencePct": 57.5,
+   "Lift": 8.2
+  },
+  {
+   "IfBought": "PACK OF 72 SKULL CAKE CASES",
+   "AlsoBuys": "PACK OF 72 RETROSPOT CAKE CASES",
+   "SupportPct": 2.02,
+   "ConfidencePct": 55.3,
+   "Lift": 8.1
+  },
+  {
+   "IfBought": "JUMBO STORAGE BAG SUKI + JUMBO BAG RED RETROSPOT",
+   "AlsoBuys": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+   "SupportPct": 2.32,
+   "ConfidencePct": 55.2,
+   "Lift": 8.0
+  },
+  {
+   "IfBought": "LUNCH BAG PINK POLKADOT + LUNCH BAG  BLACK SKULL.",
+   "AlsoBuys": "LUNCH BAG RED RETROSPOT",
+   "SupportPct": 2.1,
+   "ConfidencePct": 66.2,
+   "Lift": 7.9
+  },
+  {
+   "IfBought": "JUMBO SHOPPER VINTAGE RED PAISLEY + JUMBO BAG RED RETROSPOT",
+   "AlsoBuys": "JUMBO BAG PINK POLKADOT",
+   "SupportPct": 2.21,
+   "ConfidencePct": 55.6,
+   "Lift": 7.9
+  },
+  {
+   "IfBought": "60 TEATIME FAIRY CAKE CASES",
+   "AlsoBuys": "PACK OF 72 RETROSPOT CAKE CASES",
+   "SupportPct": 2.47,
+   "ConfidencePct": 54.1,
+   "Lift": 7.9
+  },
+  {
+   "IfBought": "LUNCH BAG SUKI DESIGN + LUNCH BAG RED RETROSPOT",
+   "AlsoBuys": "LUNCH BAG  BLACK SKULL.",
+   "SupportPct": 2.09,
+   "ConfidencePct": 57.3,
+   "Lift": 7.8
+  },
+  {
+   "IfBought": "LUNCH BAG  BLACK SKULL. + LUNCH BAG RED RETROSPOT",
+   "AlsoBuys": "LUNCH BAG SUKI DESIGN",
+   "SupportPct": 2.09,
+   "ConfidencePct": 57.0,
+   "Lift": 7.8
+  },
+  {
+   "IfBought": "JUMBO STORAGE BAG SKULLS",
+   "AlsoBuys": "JUMBO STORAGE BAG SUKI",
+   "SupportPct": 2.21,
+   "ConfidencePct": 53.5,
+   "Lift": 7.8
+  },
+  {
+   "IfBought": "JUMBO BAG SPACEBOY DESIGN",
+   "AlsoBuys": "JUMBO STORAGE BAG SUKI",
+   "SupportPct": 2.01,
+   "ConfidencePct": 53.4,
+   "Lift": 7.8
+  },
+  {
+   "IfBought": "JUMBO BAG WOODLAND ANIMALS",
+   "AlsoBuys": "JUMBO BAG PINK POLKADOT",
+   "SupportPct": 2.4,
+   "ConfidencePct": 53.9,
+   "Lift": 7.7
+  },
+  {
+   "IfBought": "HEART OF WICKER LARGE",
+   "AlsoBuys": "HEART OF WICKER SMALL",
+   "SupportPct": 2.93,
+   "ConfidencePct": 52.9,
+   "Lift": 7.5
+  },
+  {
+   "IfBought": "JUMBO BAG PINK POLKADOT + JUMBO BAG RED RETROSPOT",
+   "AlsoBuys": "JUMBO STORAGE BAG SUKI",
+   "SupportPct": 2.42,
+   "ConfidencePct": 51.2,
+   "Lift": 7.5
+  },
+  {
+   "IfBought": "JUMBO BAG WOODLAND ANIMALS",
+   "AlsoBuys": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+   "SupportPct": 2.27,
+   "ConfidencePct": 50.9,
+   "Lift": 7.4
+  },
+  {
+   "IfBought": "JUMBO BAG SCANDINAVIAN BLUE PAISLEY",
+   "AlsoBuys": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+   "SupportPct": 2.34,
+   "ConfidencePct": 50.0,
+   "Lift": 7.3
+  },
+  {
+   "IfBought": "LUNCH BAG SUKI DESIGN + LUNCH BAG  BLACK SKULL.",
+   "AlsoBuys": "LUNCH BAG RED RETROSPOT",
+   "SupportPct": 2.09,
+   "ConfidencePct": 61.0,
+   "Lift": 7.2
+  },
+  {
+   "IfBought": "LUNCH BAG PINK POLKADOT",
+   "AlsoBuys": "LUNCH BAG  BLACK SKULL.",
+   "SupportPct": 3.17,
+   "ConfidencePct": 52.0,
+   "Lift": 7.1
+  },
+  {
+   "IfBought": "JUMBO SHOPPER VINTAGE RED PAISLEY + JUMBO BAG PINK POLKADOT",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.21,
+   "ConfidencePct": 80.3,
+   "Lift": 6.9
+  },
+  {
+   "IfBought": "JUMBO STORAGE BAG SUKI + JUMBO BAG PINK POLKADOT",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.42,
+   "ConfidencePct": 79.3,
+   "Lift": 6.8
+  },
+  {
+   "IfBought": "LUNCH BAG PINK POLKADOT",
+   "AlsoBuys": "LUNCH BAG RED RETROSPOT",
+   "SupportPct": 3.34,
+   "ConfidencePct": 54.9,
+   "Lift": 6.5
+  },
+  {
+   "IfBought": "JUMBO STORAGE BAG SUKI + JUMBO SHOPPER VINTAGE RED PAISLEY",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.32,
+   "ConfidencePct": 74.6,
+   "Lift": 6.4
+  },
+  {
+   "IfBought": "LUNCH BAG WOODLAND",
+   "AlsoBuys": "LUNCH BAG RED RETROSPOT",
+   "SupportPct": 2.75,
+   "ConfidencePct": 52.4,
+   "Lift": 6.2
+  },
+  {
+   "IfBought": "LUNCH BAG SUKI DESIGN",
+   "AlsoBuys": "LUNCH BAG RED RETROSPOT",
+   "SupportPct": 3.65,
+   "ConfidencePct": 50.2,
+   "Lift": 6.0
+  },
+  {
+   "IfBought": "JUMBO BAG PINK POLKADOT",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 4.72,
+   "ConfidencePct": 67.5,
+   "Lift": 5.8
+  },
+  {
+   "IfBought": "JUMBO BAG SCANDINAVIAN BLUE PAISLEY",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 3.12,
+   "ConfidencePct": 66.8,
+   "Lift": 5.7
+  },
+  {
+   "IfBought": "JUMBO BAG TOYS",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.04,
+   "ConfidencePct": 66.5,
+   "Lift": 5.7
+  },
+  {
+   "IfBought": "JUMBO BAG STRAWBERRY",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 3.11,
+   "ConfidencePct": 65.1,
+   "Lift": 5.6
+  },
+  {
+   "IfBought": "JUMBO BAG WOODLAND ANIMALS",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.86,
+   "ConfidencePct": 64.3,
+   "Lift": 5.5
+  },
+  {
+   "IfBought": "JUMBO BAG SPACEBOY DESIGN",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.36,
+   "ConfidencePct": 62.8,
+   "Lift": 5.4
+  },
+  {
+   "IfBought": "JUMBO  BAG BAROQUE BLACK WHITE",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 3.41,
+   "ConfidencePct": 62.4,
+   "Lift": 5.4
+  },
+  {
+   "IfBought": "JUMBO STORAGE BAG SUKI",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 4.21,
+   "ConfidencePct": 61.5,
+   "Lift": 5.3
+  },
+  {
+   "IfBought": "RED HANGING HEART T-LIGHT HOLDER",
+   "AlsoBuys": "WHITE HANGING HEART T-LIGHT HOLDER",
+   "SupportPct": 2.85,
+   "ConfidencePct": 67.0,
+   "Lift": 5.2
+  },
+  {
+   "IfBought": "JUMBO BAG OWLS",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.22,
+   "ConfidencePct": 60.1,
+   "Lift": 5.2
+  },
+  {
+   "IfBought": "JUMBO BAG PINK VINTAGE PAISLEY",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.96,
+   "ConfidencePct": 59.9,
+   "Lift": 5.2
+  },
+  {
+   "IfBought": "JUMBO STORAGE BAG SKULLS",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.45,
+   "ConfidencePct": 59.3,
+   "Lift": 5.1
+  },
+  {
+   "IfBought": "GREEN REGENCY TEACUP AND SAUCER + ROSES REGENCY TEACUP AND SAUCER",
+   "AlsoBuys": "REGENCY CAKESTAND 3 TIER",
+   "SupportPct": 2.16,
+   "ConfidencePct": 50.9,
+   "Lift": 5.1
+  },
+  {
+   "IfBought": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 3.97,
+   "ConfidencePct": 57.8,
+   "Lift": 5.0
+  },
+  {
+   "IfBought": "JUMBO BAG APPLES",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 3.05,
+   "ConfidencePct": 57.0,
+   "Lift": 4.9
+  },
+  {
+   "IfBought": "RECYCLING BAG RETROSPOT",
+   "AlsoBuys": "JUMBO BAG RED RETROSPOT",
+   "SupportPct": 2.44,
+   "ConfidencePct": 56.8,
+   "Lift": 4.9
+  }
+ ]
+}

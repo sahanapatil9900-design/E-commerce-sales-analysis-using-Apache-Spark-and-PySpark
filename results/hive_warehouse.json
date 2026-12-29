@@ -1,0 +1,34 @@
+{
+ "rows": 519795,
+ "revenue": 9860985.3,
+ "partitions": 13,
+ "hive_top_countries": [
+  {
+   "Country": "United Kingdom",
+   "Revenue": 8359371.64
+  },
+  {
+   "Country": "Netherlands",
+   "Revenue": 283479.54
+  },
+  {
+   "Country": "EIRE",
+   "Revenue": 261649.81
+  },
+  {
+   "Country": "Germany",
+   "Revenue": 203961.43
+  },
+  {
+   "Country": "France",
+   "Revenue": 182834.59
+  }
+ ],
+ "data_files": 13,
+ "files_read_for_one_month": 1,
+ "size_mb": {
+  "raw_csv": 45.0,
+  "clean_parquet": 6.2,
+  "hive_orc": 4.5
+ }
+}

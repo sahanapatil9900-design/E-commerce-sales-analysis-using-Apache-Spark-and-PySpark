@@ -1,0 +1,1645 @@
+{
+ "kpi": {
+  "lines": 519795,
+  "orders": 19693,
+  "customers": 4324,
+  "products": 3787,
+  "countries": 38,
+  "units": 5337962,
+  "revenue": 9860985.3,
+  "average_order": 500.74,
+  "guest_revenue": 1509593.23
+ },
+ "median_order": 300.88,
+ "monthly_sales": [
+  {
+   "Month": "2010-12",
+   "Revenue": 765236.63,
+   "Orders": 1542,
+   "Customers": 883,
+   "TradingDays": 20,
+   "AverageOrder": 496.26,
+   "GrowthPct": null
+  },
+  {
+   "Month": "2011-01",
+   "Revenue": 564502.04,
+   "Orders": 1075,
+   "Customers": 738,
+   "TradingDays": 24,
+   "AverageOrder": 525.12,
+   "GrowthPct": -26.2
+  },
+  {
+   "Month": "2011-02",
+   "Revenue": 504203.28,
+   "Orders": 1090,
+   "Customers": 756,
+   "TradingDays": 24,
+   "AverageOrder": 462.57,
+   "GrowthPct": -10.7
+  },
+  {
+   "Month": "2011-03",
+   "Revenue": 680639.81,
+   "Orders": 1434,
+   "Customers": 970,
+   "TradingDays": 27,
+   "AverageOrder": 474.64,
+   "GrowthPct": 35.0
+  },
+  {
+   "Month": "2011-04",
+   "Revenue": 510933.69,
+   "Orders": 1229,
+   "Customers": 850,
+   "TradingDays": 21,
+   "AverageOrder": 415.73,
+   "GrowthPct": -24.9
+  },
+  {
+   "Month": "2011-05",
+   "Revenue": 732823.28,
+   "Orders": 1661,
+   "Customers": 1051,
+   "TradingDays": 25,
+   "AverageOrder": 441.19,
+   "GrowthPct": 43.4
+  },
+  {
+   "Month": "2011-06",
+   "Revenue": 728484.46,
+   "Orders": 1517,
+   "Customers": 989,
+   "TradingDays": 26,
+   "AverageOrder": 480.21,
+   "GrowthPct": -0.6
+  },
+  {
+   "Month": "2011-07",
+   "Revenue": 678519.36,
+   "Orders": 1447,
+   "Customers": 946,
+   "TradingDays": 26,
+   "AverageOrder": 468.91,
+   "GrowthPct": -6.9
+  },
+  {
+   "Month": "2011-08",
+   "Revenue": 718808.92,
+   "Orders": 1336,
+   "Customers": 933,
+   "TradingDays": 26,
+   "AverageOrder": 538.03,
+   "GrowthPct": 5.9
+  },
+  {
+   "Month": "2011-09",
+   "Revenue": 1017280.59,
+   "Orders": 1811,
+   "Customers": 1256,
+   "TradingDays": 26,
+   "AverageOrder": 561.72,
+   "GrowthPct": 41.5
+  },
+  {
+   "Month": "2011-10",
+   "Revenue": 1072815.84,
+   "Orders": 1992,
+   "Customers": 1358,
+   "TradingDays": 26,
+   "AverageOrder": 538.56,
+   "GrowthPct": 5.5
+  },
+  {
+   "Month": "2011-11",
+   "Revenue": 1441291.59,
+   "Orders": 2746,
+   "Customers": 1659,
+   "TradingDays": 26,
+   "AverageOrder": 524.87,
+   "GrowthPct": 34.3
+  },
+  {
+   "Month": "2011-12",
+   "Revenue": 445445.81,
+   "Orders": 813,
+   "Customers": 612,
+   "TradingDays": 8,
+   "AverageOrder": 547.9,
+   "GrowthPct": -69.1
+  }
+ ],
+ "sales_by_weekday": [
+  {
+   "Weekday": "Thu",
+   "Revenue": 2100333.42,
+   "Orders": 4192
+  },
+  {
+   "Weekday": "Tue",
+   "Revenue": 1972422.23,
+   "Orders": 3494
+  },
+  {
+   "Weekday": "Wed",
+   "Revenue": 1763816.05,
+   "Orders": 3656
+  },
+  {
+   "Weekday": "Mon",
+   "Revenue": 1664574.07,
+   "Orders": 3059
+  },
+  {
+   "Weekday": "Fri",
+   "Revenue": 1570225.15,
+   "Orders": 3095
+  },
+  {
+   "Weekday": "Sun",
+   "Revenue": 789614.38,
+   "Orders": 2197
+  }
+ ],
+ "sales_by_hour": [
+  {
+   "Hour": 6,
+   "Revenue": 4.25,
+   "Orders": 1
+  },
+  {
+   "Hour": 7,
+   "Revenue": 30456.46,
+   "Orders": 29
+  },
+  {
+   "Hour": 8,
+   "Revenue": 277125.65,
+   "Orders": 564
+  },
+  {
+   "Hour": 9,
+   "Revenue": 773946.18,
+   "Orders": 1460
+  },
+  {
+   "Hour": 10,
+   "Revenue": 1308188.75,
+   "Orders": 2328
+  },
+  {
+   "Hour": 11,
+   "Revenue": 1175423.39,
+   "Orders": 2362
+  },
+  {
+   "Hour": 12,
+   "Revenue": 1376256.63,
+   "Orders": 3198
+  },
+  {
+   "Hour": 13,
+   "Revenue": 1209686.57,
+   "Orders": 2724
+  },
+  {
+   "Hour": 14,
+   "Revenue": 1109708.63,
+   "Orders": 2414
+  },
+  {
+   "Hour": 15,
+   "Revenue": 1260595.04,
+   "Orders": 2299
+  },
+  {
+   "Hour": 16,
+   "Revenue": 703294.98,
+   "Orders": 1308
+  },
+  {
+   "Hour": 17,
+   "Revenue": 433042.27,
+   "Orders": 655
+  },
+  {
+   "Hour": 18,
+   "Revenue": 137707.92,
+   "Orders": 191
+  },
+  {
+   "Hour": 19,
+   "Revenue": 46742.1,
+   "Orders": 143
+  },
+  {
+   "Hour": 20,
+   "Revenue": 18806.48,
+   "Orders": 18
+  }
+ ],
+ "sales_by_weekday_and_hour": [
+  {
+   "Weekday": "Fri",
+   "Hour": 7,
+   "Revenue": 16834.88
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 8,
+   "Revenue": 51544.13
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 9,
+   "Revenue": 155505.14
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 10,
+   "Revenue": 219057.72
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 11,
+   "Revenue": 195177.41
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 12,
+   "Revenue": 230763.07
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 13,
+   "Revenue": 185466.33
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 14,
+   "Revenue": 205752.79
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 15,
+   "Revenue": 184415.99
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 16,
+   "Revenue": 76699.02
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 17,
+   "Revenue": 48540.94
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 18,
+   "Revenue": 75.5
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 19,
+   "Revenue": 373.04
+  },
+  {
+   "Weekday": "Fri",
+   "Hour": 20,
+   "Revenue": 19.19
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 7,
+   "Revenue": 1431.83
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 8,
+   "Revenue": 44021.49
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 9,
+   "Revenue": 144648.8
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 10,
+   "Revenue": 211788.55
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 11,
+   "Revenue": 171997.06
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 12,
+   "Revenue": 189753.12
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 13,
+   "Revenue": 227368.69
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 14,
+   "Revenue": 205499.44
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 15,
+   "Revenue": 180385.14
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 16,
+   "Revenue": 108894.18
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 17,
+   "Revenue": 176570.89
+  },
+  {
+   "Weekday": "Mon",
+   "Hour": 18,
+   "Revenue": 2214.88
+  },
+  {
+   "Weekday": "Sun",
+   "Hour": 9,
+   "Revenue": 778.8
+  },
+  {
+   "Weekday": "Sun",
+   "Hour": 10,
+   "Revenue": 79424.03
+  },
+  {
+   "Weekday": "Sun",
+   "Hour": 11,
+   "Revenue": 143055.37
+  },
+  {
+   "Weekday": "Sun",
+   "Hour": 12,
+   "Revenue": 151451.31
+  },
+  {
+   "Weekday": "Sun",
+   "Hour": 13,
+   "Revenue": 142114.38
+  },
+  {
+   "Weekday": "Sun",
+   "Hour": 14,
+   "Revenue": 107161.27
+  },
+  {
+   "Weekday": "Sun",
+   "Hour": 15,
+   "Revenue": 126601.99
+  },
+  {
+   "Weekday": "Sun",
+   "Hour": 16,
+   "Revenue": 39027.23
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 6,
+   "Revenue": 4.25
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 7,
+   "Revenue": 6883.71
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 8,
+   "Revenue": 65941.35
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 9,
+   "Revenue": 158055.97
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 10,
+   "Revenue": 288658.65
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 11,
+   "Revenue": 177656.2
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 12,
+   "Revenue": 281105.03
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 13,
+   "Revenue": 196759.08
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 14,
+   "Revenue": 207040.33
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 15,
+   "Revenue": 249554.59
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 16,
+   "Revenue": 183443.52
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 17,
+   "Revenue": 116133.82
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 18,
+   "Revenue": 119865.47
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 19,
+   "Revenue": 43475.66
+  },
+  {
+   "Weekday": "Thu",
+   "Hour": 20,
+   "Revenue": 5755.79
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 7,
+   "Revenue": 1962.58
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 8,
+   "Revenue": 71445.36
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 9,
+   "Revenue": 182563.05
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 10,
+   "Revenue": 253418.67
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 11,
+   "Revenue": 273673.07
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 12,
+   "Revenue": 238872.45
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 13,
+   "Revenue": 229288.41
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 14,
+   "Revenue": 191446.42
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 15,
+   "Revenue": 289909.0
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 16,
+   "Revenue": 173291.97
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 17,
+   "Revenue": 50999.18
+  },
+  {
+   "Weekday": "Tue",
+   "Hour": 18,
+   "Revenue": 15552.07
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 7,
+   "Revenue": 3343.46
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 8,
+   "Revenue": 44173.32
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 9,
+   "Revenue": 132394.42
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 10,
+   "Revenue": 255841.13
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 11,
+   "Revenue": 213864.28
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 12,
+   "Revenue": 284311.65
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 13,
+   "Revenue": 228689.68
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 14,
+   "Revenue": 192808.38
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 15,
+   "Revenue": 229728.33
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 16,
+   "Revenue": 121939.06
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 17,
+   "Revenue": 40797.44
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 19,
+   "Revenue": 2893.4
+  },
+  {
+   "Weekday": "Wed",
+   "Hour": 20,
+   "Revenue": 13031.5
+  }
+ ],
+ "sales_by_country": [
+  {
+   "Country": "United Kingdom",
+   "Revenue": 8359371.64,
+   "Orders": 17831,
+   "Customers": 3909,
+   "AverageOrder": 468.81,
+   "SharePct": 84.77
+  },
+  {
+   "Country": "Netherlands",
+   "Revenue": 283479.54,
+   "Orders": 93,
+   "Customers": 9,
+   "AverageOrder": 3048.17,
+   "SharePct": 2.87
+  },
+  {
+   "Country": "EIRE",
+   "Revenue": 261649.81,
+   "Orders": 280,
+   "Customers": 3,
+   "AverageOrder": 934.46,
+   "SharePct": 2.65
+  },
+  {
+   "Country": "Germany",
+   "Revenue": 203961.43,
+   "Orders": 443,
+   "Customers": 94,
+   "AverageOrder": 460.41,
+   "SharePct": 2.07
+  },
+  {
+   "Country": "France",
+   "Revenue": 182834.59,
+   "Orders": 382,
+   "Customers": 87,
+   "AverageOrder": 478.62,
+   "SharePct": 1.85
+  },
+  {
+   "Country": "Australia",
+   "Revenue": 137124.05,
+   "Orders": 53,
+   "Customers": 9,
+   "AverageOrder": 2587.25,
+   "SharePct": 1.39
+  },
+  {
+   "Country": "Switzerland",
+   "Revenue": 52717.45,
+   "Orders": 49,
+   "Customers": 21,
+   "AverageOrder": 1075.87,
+   "SharePct": 0.53
+  },
+  {
+   "Country": "Spain",
+   "Revenue": 52029.97,
+   "Orders": 87,
+   "Customers": 29,
+   "AverageOrder": 598.05,
+   "SharePct": 0.53
+  },
+  {
+   "Country": "Japan",
+   "Revenue": 37314.37,
+   "Orders": 19,
+   "Customers": 8,
+   "AverageOrder": 1963.91,
+   "SharePct": 0.38
+  },
+  {
+   "Country": "Belgium",
+   "Revenue": 36813.69,
+   "Orders": 98,
+   "Customers": 25,
+   "AverageOrder": 375.65,
+   "SharePct": 0.37
+  },
+  {
+   "Country": "Sweden",
+   "Revenue": 36410.83,
+   "Orders": 34,
+   "Customers": 8,
+   "AverageOrder": 1070.91,
+   "SharePct": 0.37
+  },
+  {
+   "Country": "Norway",
+   "Revenue": 32319.31,
+   "Orders": 32,
+   "Customers": 10,
+   "AverageOrder": 1009.98,
+   "SharePct": 0.33
+  },
+  {
+   "Country": "Portugal",
+   "Revenue": 26831.26,
+   "Orders": 50,
+   "Customers": 19,
+   "AverageOrder": 536.63,
+   "SharePct": 0.27
+  },
+  {
+   "Country": "Channel Islands",
+   "Revenue": 19997.54,
+   "Orders": 25,
+   "Customers": 9,
+   "AverageOrder": 799.9,
+   "SharePct": 0.2
+  },
+  {
+   "Country": "Finland",
+   "Revenue": 18344.88,
+   "Orders": 40,
+   "Customers": 12,
+   "AverageOrder": 458.62,
+   "SharePct": 0.19
+  },
+  {
+   "Country": "Denmark",
+   "Revenue": 18081.24,
+   "Orders": 18,
+   "Customers": 9,
+   "AverageOrder": 1004.51,
+   "SharePct": 0.18
+  },
+  {
+   "Country": "Italy",
+   "Revenue": 15586.74,
+   "Orders": 35,
+   "Customers": 14,
+   "AverageOrder": 445.34,
+   "SharePct": 0.16
+  },
+  {
+   "Country": "Cyprus",
+   "Revenue": 12940.91,
+   "Orders": 13,
+   "Customers": 8,
+   "AverageOrder": 995.45,
+   "SharePct": 0.13
+  },
+  {
+   "Country": "Hong Kong",
+   "Revenue": 9744.19,
+   "Orders": 7,
+   "Customers": 0,
+   "AverageOrder": 1392.03,
+   "SharePct": 0.1
+  },
+  {
+   "Country": "Singapore",
+   "Revenue": 9120.39,
+   "Orders": 4,
+   "Customers": 1,
+   "AverageOrder": 2280.1,
+   "SharePct": 0.09
+  },
+  {
+   "Country": "Austria",
+   "Revenue": 8742.68,
+   "Orders": 17,
+   "Customers": 11,
+   "AverageOrder": 514.28,
+   "SharePct": 0.09
+  },
+  {
+   "Country": "Israel",
+   "Revenue": 8129.41,
+   "Orders": 8,
+   "Customers": 3,
+   "AverageOrder": 1016.18,
+   "SharePct": 0.08
+  },
+  {
+   "Country": "Poland",
+   "Revenue": 6909.85,
+   "Orders": 19,
+   "Customers": 6,
+   "AverageOrder": 363.68,
+   "SharePct": 0.07
+  },
+  {
+   "Country": "Unspecified",
+   "Revenue": 4740.94,
+   "Orders": 13,
+   "Customers": 4,
+   "AverageOrder": 364.69,
+   "SharePct": 0.05
+  },
+  {
+   "Country": "Greece",
+   "Revenue": 4425.52,
+   "Orders": 5,
+   "Customers": 4,
+   "AverageOrder": 885.1,
+   "SharePct": 0.04
+  },
+  {
+   "Country": "Iceland",
+   "Revenue": 4310.0,
+   "Orders": 7,
+   "Customers": 1,
+   "AverageOrder": 615.71,
+   "SharePct": 0.04
+  },
+  {
+   "Country": "Canada",
+   "Revenue": 3115.44,
+   "Orders": 5,
+   "Customers": 4,
+   "AverageOrder": 623.09,
+   "SharePct": 0.03
+  },
+  {
+   "Country": "Malta",
+   "Revenue": 2030.79,
+   "Orders": 5,
+   "Customers": 2,
+   "AverageOrder": 406.16,
+   "SharePct": 0.02
+  },
+  {
+   "Country": "United Arab Emirates",
+   "Revenue": 1864.78,
+   "Orders": 2,
+   "Customers": 2,
+   "AverageOrder": 932.39,
+   "SharePct": 0.02
+  },
+  {
+   "Country": "USA",
+   "Revenue": 1730.92,
+   "Orders": 3,
+   "Customers": 2,
+   "AverageOrder": 576.97,
+   "SharePct": 0.02
+  },
+  {
+   "Country": "Lebanon",
+   "Revenue": 1693.88,
+   "Orders": 1,
+   "Customers": 1,
+   "AverageOrder": 1693.88,
+   "SharePct": 0.02
+  },
+  {
+   "Country": "Lithuania",
+   "Revenue": 1661.06,
+   "Orders": 4,
+   "Customers": 1,
+   "AverageOrder": 415.27,
+   "SharePct": 0.02
+  },
+  {
+   "Country": "European Community",
+   "Revenue": 1159.25,
+   "Orders": 3,
+   "Customers": 1,
+   "AverageOrder": 386.42,
+   "SharePct": 0.01
+  },
+  {
+   "Country": "Brazil",
+   "Revenue": 1143.6,
+   "Orders": 1,
+   "Customers": 1,
+   "AverageOrder": 1143.6,
+   "SharePct": 0.01
+  },
+  {
+   "Country": "RSA",
+   "Revenue": 1002.31,
+   "Orders": 1,
+   "Customers": 1,
+   "AverageOrder": 1002.31,
+   "SharePct": 0.01
+  },
+  {
+   "Country": "Bahrain",
+   "Revenue": 754.14,
+   "Orders": 3,
+   "Customers": 2,
+   "AverageOrder": 251.38,
+   "SharePct": 0.01
+  },
+  {
+   "Country": "Czech Republic",
+   "Revenue": 750.98,
+   "Orders": 2,
+   "Customers": 1,
+   "AverageOrder": 375.49,
+   "SharePct": 0.01
+  },
+  {
+   "Country": "Saudi Arabia",
+   "Revenue": 145.92,
+   "Orders": 1,
+   "Customers": 1,
+   "AverageOrder": 145.92,
+   "SharePct": 0.0
+  }
+ ],
+ "top_products": [
+  {
+   "StockCode": "22423",
+   "Product": "REGENCY CAKESTAND 3 TIER",
+   "Revenue": 170280.39,
+   "Units": 13510,
+   "Orders": 1948
+  },
+  {
+   "StockCode": "85123A",
+   "Product": "WHITE HANGING HEART T-LIGHT HOLDER",
+   "Revenue": 99941.43,
+   "Units": 35409,
+   "Orders": 2253
+  },
+  {
+   "StockCode": "47566",
+   "Product": "PARTY BUNTING",
+   "Revenue": 98614.83,
+   "Units": 18091,
+   "Orders": 1675
+  },
+  {
+   "StockCode": "85099B",
+   "Product": "JUMBO BAG RED RETROSPOT",
+   "Revenue": 92601.23,
+   "Units": 47490,
+   "Orders": 2078
+  },
+  {
+   "StockCode": "23084",
+   "Product": "RABBIT NIGHT LIGHT",
+   "Revenue": 66807.63,
+   "Units": 30709,
+   "Orders": 991
+  },
+  {
+   "StockCode": "22086",
+   "Product": "PAPER CHAIN KIT 50'S CHRISTMAS",
+   "Revenue": 63834.94,
+   "Units": 18922,
+   "Orders": 1152
+  },
+  {
+   "StockCode": "84879",
+   "Product": "ASSORTED COLOUR BIRD ORNAMENT",
+   "Revenue": 58878.61,
+   "Units": 36333,
+   "Orders": 1452
+  },
+  {
+   "StockCode": "79321",
+   "Product": "CHILLI LIGHTS",
+   "Revenue": 53761.61,
+   "Units": 10225,
+   "Orders": 658
+  },
+  {
+   "StockCode": "22197",
+   "Product": "POPCORN HOLDER",
+   "Revenue": 51171.77,
+   "Units": 56676,
+   "Orders": 1389
+  },
+  {
+   "StockCode": "22502",
+   "Product": "PICNIC BASKET WICKER SMALL",
+   "Revenue": 51064.17,
+   "Units": 1869,
+   "Orders": 460
+  }
+ ],
+ "customer_retention": [
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 0,
+   "Active": 883,
+   "NewCustomers": 883,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 1,
+   "Active": 323,
+   "NewCustomers": 883,
+   "RetentionPct": 36.6
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 2,
+   "Active": 286,
+   "NewCustomers": 883,
+   "RetentionPct": 32.4
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 3,
+   "Active": 338,
+   "NewCustomers": 883,
+   "RetentionPct": 38.3
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 4,
+   "Active": 318,
+   "NewCustomers": 883,
+   "RetentionPct": 36.0
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 5,
+   "Active": 352,
+   "NewCustomers": 883,
+   "RetentionPct": 39.9
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 6,
+   "Active": 319,
+   "NewCustomers": 883,
+   "RetentionPct": 36.1
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 7,
+   "Active": 308,
+   "NewCustomers": 883,
+   "RetentionPct": 34.9
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 8,
+   "Active": 312,
+   "NewCustomers": 883,
+   "RetentionPct": 35.3
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 9,
+   "Active": 348,
+   "NewCustomers": 883,
+   "RetentionPct": 39.4
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 10,
+   "Active": 330,
+   "NewCustomers": 883,
+   "RetentionPct": 37.4
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 11,
+   "Active": 444,
+   "NewCustomers": 883,
+   "RetentionPct": 50.3
+  },
+  {
+   "FirstOrderMonth": "2010-12",
+   "MonthsLater": 12,
+   "Active": 233,
+   "NewCustomers": 883,
+   "RetentionPct": 26.4
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 0,
+   "Active": 415,
+   "NewCustomers": 415,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 1,
+   "Active": 90,
+   "NewCustomers": 415,
+   "RetentionPct": 21.7
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 2,
+   "Active": 111,
+   "NewCustomers": 415,
+   "RetentionPct": 26.7
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 3,
+   "Active": 95,
+   "NewCustomers": 415,
+   "RetentionPct": 22.9
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 4,
+   "Active": 132,
+   "NewCustomers": 415,
+   "RetentionPct": 31.8
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 5,
+   "Active": 120,
+   "NewCustomers": 415,
+   "RetentionPct": 28.9
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 6,
+   "Active": 103,
+   "NewCustomers": 415,
+   "RetentionPct": 24.8
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 7,
+   "Active": 100,
+   "NewCustomers": 415,
+   "RetentionPct": 24.1
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 8,
+   "Active": 123,
+   "NewCustomers": 415,
+   "RetentionPct": 29.6
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 9,
+   "Active": 136,
+   "NewCustomers": 415,
+   "RetentionPct": 32.8
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 10,
+   "Active": 152,
+   "NewCustomers": 415,
+   "RetentionPct": 36.6
+  },
+  {
+   "FirstOrderMonth": "2011-01",
+   "MonthsLater": 11,
+   "Active": 49,
+   "NewCustomers": 415,
+   "RetentionPct": 11.8
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 0,
+   "Active": 380,
+   "NewCustomers": 380,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 1,
+   "Active": 71,
+   "NewCustomers": 380,
+   "RetentionPct": 18.7
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 2,
+   "Active": 71,
+   "NewCustomers": 380,
+   "RetentionPct": 18.7
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 3,
+   "Active": 108,
+   "NewCustomers": 380,
+   "RetentionPct": 28.4
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 4,
+   "Active": 103,
+   "NewCustomers": 380,
+   "RetentionPct": 27.1
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 5,
+   "Active": 93,
+   "NewCustomers": 380,
+   "RetentionPct": 24.5
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 6,
+   "Active": 97,
+   "NewCustomers": 380,
+   "RetentionPct": 25.5
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 7,
+   "Active": 104,
+   "NewCustomers": 380,
+   "RetentionPct": 27.4
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 8,
+   "Active": 94,
+   "NewCustomers": 380,
+   "RetentionPct": 24.7
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 9,
+   "Active": 116,
+   "NewCustomers": 380,
+   "RetentionPct": 30.5
+  },
+  {
+   "FirstOrderMonth": "2011-02",
+   "MonthsLater": 10,
+   "Active": 26,
+   "NewCustomers": 380,
+   "RetentionPct": 6.8
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 0,
+   "Active": 450,
+   "NewCustomers": 450,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 1,
+   "Active": 66,
+   "NewCustomers": 450,
+   "RetentionPct": 14.7
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 2,
+   "Active": 112,
+   "NewCustomers": 450,
+   "RetentionPct": 24.9
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 3,
+   "Active": 88,
+   "NewCustomers": 450,
+   "RetentionPct": 19.6
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 4,
+   "Active": 101,
+   "NewCustomers": 450,
+   "RetentionPct": 22.4
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 5,
+   "Active": 76,
+   "NewCustomers": 450,
+   "RetentionPct": 16.9
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 6,
+   "Active": 120,
+   "NewCustomers": 450,
+   "RetentionPct": 26.7
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 7,
+   "Active": 104,
+   "NewCustomers": 450,
+   "RetentionPct": 23.1
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 8,
+   "Active": 126,
+   "NewCustomers": 450,
+   "RetentionPct": 28.0
+  },
+  {
+   "FirstOrderMonth": "2011-03",
+   "MonthsLater": 9,
+   "Active": 40,
+   "NewCustomers": 450,
+   "RetentionPct": 8.9
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 0,
+   "Active": 300,
+   "NewCustomers": 300,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 1,
+   "Active": 64,
+   "NewCustomers": 300,
+   "RetentionPct": 21.3
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 2,
+   "Active": 61,
+   "NewCustomers": 300,
+   "RetentionPct": 20.3
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 3,
+   "Active": 63,
+   "NewCustomers": 300,
+   "RetentionPct": 21.0
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 4,
+   "Active": 59,
+   "NewCustomers": 300,
+   "RetentionPct": 19.7
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 5,
+   "Active": 69,
+   "NewCustomers": 300,
+   "RetentionPct": 23.0
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 6,
+   "Active": 65,
+   "NewCustomers": 300,
+   "RetentionPct": 21.7
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 7,
+   "Active": 78,
+   "NewCustomers": 300,
+   "RetentionPct": 26.0
+  },
+  {
+   "FirstOrderMonth": "2011-04",
+   "MonthsLater": 8,
+   "Active": 22,
+   "NewCustomers": 300,
+   "RetentionPct": 7.3
+  },
+  {
+   "FirstOrderMonth": "2011-05",
+   "MonthsLater": 0,
+   "Active": 283,
+   "NewCustomers": 283,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-05",
+   "MonthsLater": 1,
+   "Active": 55,
+   "NewCustomers": 283,
+   "RetentionPct": 19.4
+  },
+  {
+   "FirstOrderMonth": "2011-05",
+   "MonthsLater": 2,
+   "Active": 49,
+   "NewCustomers": 283,
+   "RetentionPct": 17.3
+  },
+  {
+   "FirstOrderMonth": "2011-05",
+   "MonthsLater": 3,
+   "Active": 49,
+   "NewCustomers": 283,
+   "RetentionPct": 17.3
+  },
+  {
+   "FirstOrderMonth": "2011-05",
+   "MonthsLater": 4,
+   "Active": 59,
+   "NewCustomers": 283,
+   "RetentionPct": 20.8
+  },
+  {
+   "FirstOrderMonth": "2011-05",
+   "MonthsLater": 5,
+   "Active": 65,
+   "NewCustomers": 283,
+   "RetentionPct": 23.0
+  },
+  {
+   "FirstOrderMonth": "2011-05",
+   "MonthsLater": 6,
+   "Active": 75,
+   "NewCustomers": 283,
+   "RetentionPct": 26.5
+  },
+  {
+   "FirstOrderMonth": "2011-05",
+   "MonthsLater": 7,
+   "Active": 26,
+   "NewCustomers": 283,
+   "RetentionPct": 9.2
+  },
+  {
+   "FirstOrderMonth": "2011-06",
+   "MonthsLater": 0,
+   "Active": 243,
+   "NewCustomers": 243,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-06",
+   "MonthsLater": 1,
+   "Active": 42,
+   "NewCustomers": 243,
+   "RetentionPct": 17.3
+  },
+  {
+   "FirstOrderMonth": "2011-06",
+   "MonthsLater": 2,
+   "Active": 38,
+   "NewCustomers": 243,
+   "RetentionPct": 15.6
+  },
+  {
+   "FirstOrderMonth": "2011-06",
+   "MonthsLater": 3,
+   "Active": 65,
+   "NewCustomers": 243,
+   "RetentionPct": 26.7
+  },
+  {
+   "FirstOrderMonth": "2011-06",
+   "MonthsLater": 4,
+   "Active": 56,
+   "NewCustomers": 243,
+   "RetentionPct": 23.0
+  },
+  {
+   "FirstOrderMonth": "2011-06",
+   "MonthsLater": 5,
+   "Active": 80,
+   "NewCustomers": 243,
+   "RetentionPct": 32.9
+  },
+  {
+   "FirstOrderMonth": "2011-06",
+   "MonthsLater": 6,
+   "Active": 23,
+   "NewCustomers": 243,
+   "RetentionPct": 9.5
+  },
+  {
+   "FirstOrderMonth": "2011-07",
+   "MonthsLater": 0,
+   "Active": 187,
+   "NewCustomers": 187,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-07",
+   "MonthsLater": 1,
+   "Active": 33,
+   "NewCustomers": 187,
+   "RetentionPct": 17.6
+  },
+  {
+   "FirstOrderMonth": "2011-07",
+   "MonthsLater": 2,
+   "Active": 38,
+   "NewCustomers": 187,
+   "RetentionPct": 20.3
+  },
+  {
+   "FirstOrderMonth": "2011-07",
+   "MonthsLater": 3,
+   "Active": 42,
+   "NewCustomers": 187,
+   "RetentionPct": 22.5
+  },
+  {
+   "FirstOrderMonth": "2011-07",
+   "MonthsLater": 4,
+   "Active": 51,
+   "NewCustomers": 187,
+   "RetentionPct": 27.3
+  },
+  {
+   "FirstOrderMonth": "2011-07",
+   "MonthsLater": 5,
+   "Active": 21,
+   "NewCustomers": 187,
+   "RetentionPct": 11.2
+  },
+  {
+   "FirstOrderMonth": "2011-08",
+   "MonthsLater": 0,
+   "Active": 169,
+   "NewCustomers": 169,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-08",
+   "MonthsLater": 1,
+   "Active": 34,
+   "NewCustomers": 169,
+   "RetentionPct": 20.1
+  },
+  {
+   "FirstOrderMonth": "2011-08",
+   "MonthsLater": 2,
+   "Active": 40,
+   "NewCustomers": 169,
+   "RetentionPct": 23.7
+  },
+  {
+   "FirstOrderMonth": "2011-08",
+   "MonthsLater": 3,
+   "Active": 41,
+   "NewCustomers": 169,
+   "RetentionPct": 24.3
+  },
+  {
+   "FirstOrderMonth": "2011-08",
+   "MonthsLater": 4,
+   "Active": 21,
+   "NewCustomers": 169,
+   "RetentionPct": 12.4
+  },
+  {
+   "FirstOrderMonth": "2011-09",
+   "MonthsLater": 0,
+   "Active": 296,
+   "NewCustomers": 296,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-09",
+   "MonthsLater": 1,
+   "Active": 70,
+   "NewCustomers": 296,
+   "RetentionPct": 23.6
+  },
+  {
+   "FirstOrderMonth": "2011-09",
+   "MonthsLater": 2,
+   "Active": 90,
+   "NewCustomers": 296,
+   "RetentionPct": 30.4
+  },
+  {
+   "FirstOrderMonth": "2011-09",
+   "MonthsLater": 3,
+   "Active": 34,
+   "NewCustomers": 296,
+   "RetentionPct": 11.5
+  },
+  {
+   "FirstOrderMonth": "2011-10",
+   "MonthsLater": 0,
+   "Active": 356,
+   "NewCustomers": 356,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-10",
+   "MonthsLater": 1,
+   "Active": 84,
+   "NewCustomers": 356,
+   "RetentionPct": 23.6
+  },
+  {
+   "FirstOrderMonth": "2011-10",
+   "MonthsLater": 2,
+   "Active": 41,
+   "NewCustomers": 356,
+   "RetentionPct": 11.5
+  },
+  {
+   "FirstOrderMonth": "2011-11",
+   "MonthsLater": 0,
+   "Active": 322,
+   "NewCustomers": 322,
+   "RetentionPct": 100.0
+  },
+  {
+   "FirstOrderMonth": "2011-11",
+   "MonthsLater": 1,
+   "Active": 36,
+   "NewCustomers": 322,
+   "RetentionPct": 11.2
+  },
+  {
+   "FirstOrderMonth": "2011-12",
+   "MonthsLater": 0,
+   "Active": 40,
+   "NewCustomers": 40,
+   "RetentionPct": 100.0
+  }
+ ],
+ "product_concentration": {
+  "top_1_pct": 17.5,
+  "top_5_pct": 44.3,
+  "top_10_pct": 60.5,
+  "top_20_pct": 77.8,
+  "top_50_pct": 95.8
+ },
+ "customer_concentration": {
+  "top_1_pct": 30.4,
+  "top_5_pct": 48.9,
+  "top_10_pct": 60.2,
+  "top_20_pct": 73.8,
+  "top_50_pct": 91.9
+ }
+}

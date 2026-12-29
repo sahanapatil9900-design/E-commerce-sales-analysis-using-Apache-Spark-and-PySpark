@@ -1,0 +1,113 @@
+{
+ "audit": {
+  "rows": 541909,
+  "missing_customer": 135080,
+  "missing_description": 1454,
+  "cancelled_lines": 9288,
+  "non_positive_qty": 10624,
+  "non_positive_price": 2517,
+  "bad_dates": 0,
+  "invoices": 25900,
+  "stock_codes": 4070,
+  "customers": 4372,
+  "countries": 38,
+  "first_ts": "2010-12-01 08:26:00",
+  "last_ts": "2011-12-09 12:50:00"
+ },
+ "steps": [
+  {
+   "step": "Raw transaction lines",
+   "rows": 541909
+  },
+  {
+   "step": "After removing exact duplicates",
+   "rows": 536641
+  },
+  {
+   "step": "After removing cancellations, returns and zero prices",
+   "rows": 524877
+  },
+  {
+   "step": "After removing postage, fees and manual entries",
+   "rows": 522504
+  },
+  {
+   "step": "After removing fully reversed sales (final)",
+   "rows": 519795
+  }
+ ],
+ "reversed": {
+  "lines": 2709,
+  "revenue": 385835.57,
+  "unmatched_value": 90065.59
+ },
+ "largest_reversed_sales": [
+  {
+   "InvoiceNo": "581483",
+   "Product": "PAPER CRAFT , LITTLE BIRDIE",
+   "Quantity": 80995,
+   "UnitPrice": 2.08,
+   "Revenue": 168469.6,
+   "SaleTS": "2011-12-09 09:15:00",
+   "CancelTS": "2011-12-09 09:27:00"
+  },
+  {
+   "InvoiceNo": "541431",
+   "Product": "MEDIUM CERAMIC TOP STORAGE JAR",
+   "Quantity": 74215,
+   "UnitPrice": 1.04,
+   "Revenue": 77183.6,
+   "SaleTS": "2011-01-18 10:01:00",
+   "CancelTS": "2011-01-18 10:17:00"
+  },
+  {
+   "InvoiceNo": "540815",
+   "Product": "FAIRY CAKE FLANNEL ASSORTED COLOUR",
+   "Quantity": 3114,
+   "UnitPrice": 2.1,
+   "Revenue": 6539.4,
+   "SaleTS": "2011-01-11 12:55:00",
+   "CancelTS": "2011-04-18 13:08:00"
+  },
+  {
+   "InvoiceNo": "540815",
+   "Product": "WHITE HANGING HEART T-LIGHT HOLDER",
+   "Quantity": 1930,
+   "UnitPrice": 2.55,
+   "Revenue": 4921.5,
+   "SaleTS": "2011-01-11 12:55:00",
+   "CancelTS": "2011-04-18 13:08:00"
+  },
+  {
+   "InvoiceNo": "540818",
+   "Product": "DOORMAT FAIRY CAKE",
+   "Quantity": 670,
+   "UnitPrice": 6.75,
+   "Revenue": 4522.5,
+   "SaleTS": "2011-01-11 12:57:00",
+   "CancelTS": "2011-04-18 13:08:00"
+  }
+ ],
+ "top_products_before_pairing": [
+  {
+   "Product": "REGENCY CAKESTAND 3 TIER",
+   "Revenue": 174156.5399999995
+  },
+  {
+   "Product": "PAPER CRAFT , LITTLE BIRDIE",
+   "Revenue": 168469.6
+  },
+  {
+   "Product": "WHITE HANGING HEART T-LIGHT HOLDER",
+   "Revenue": 106415.2299999996
+  },
+  {
+   "Product": "PARTY BUNTING",
+   "Revenue": 99445.2300000003
+  },
+  {
+   "Product": "JUMBO BAG RED RETROSPOT",
+   "Revenue": 94159.8100000006
+  }
+ ]
+}

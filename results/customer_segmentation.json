@@ -1,0 +1,83 @@
+{
+ "customers": 4324,
+ "ordered_more_than_once_pct": 65.3,
+ "k_comparison": [
+  {
+   "k": 2,
+   "error": 6450.5,
+   "silhouette": 0.6239
+  },
+  {
+   "k": 3,
+   "error": 4823.4,
+   "silhouette": 0.506
+  },
+  {
+   "k": 4,
+   "error": 3896.7,
+   "silhouette": 0.4974
+  },
+  {
+   "k": 5,
+   "error": 3254.7,
+   "silhouette": 0.4724
+  },
+  {
+   "k": 6,
+   "error": 2821.8,
+   "silhouette": 0.4632
+  },
+  {
+   "k": 7,
+   "error": 2511.4,
+   "silhouette": 0.4557
+  },
+  {
+   "k": 8,
+   "error": 2309.1,
+   "silhouette": 0.4365
+  }
+ ],
+ "customer_segments": [
+  {
+   "Segment": "Champions",
+   "Customers": 701,
+   "CustomerPct": 16.2,
+   "MedianRecency": 9.0,
+   "MedianOrders": 10.0,
+   "MedianSpend": 3586.03,
+   "Revenue": 5371316.97,
+   "RevenuePct": 64.3
+  },
+  {
+   "Segment": "Loyal",
+   "Customers": 1181,
+   "CustomerPct": 27.3,
+   "MedianRecency": 52.0,
+   "MedianOrders": 4.0,
+   "MedianSpend": 1331.57,
+   "Revenue": 2003719.71,
+   "RevenuePct": 24.0
+  },
+  {
+   "Segment": "New or light",
+   "Customers": 886,
+   "CustomerPct": 20.5,
+   "MedianRecency": 20.0,
+   "MedianOrders": 2.0,
+   "MedianSpend": 409.0,
+   "Revenue": 427638.13,
+   "RevenuePct": 5.1
+  },
+  {
+   "Segment": "Dormant",
+   "Customers": 1556,
+   "CustomerPct": 36.0,
+   "MedianRecency": 186.0,
+   "MedianOrders": 1.0,
+   "MedianSpend": 296.67,
+   "Revenue": 548717.26,
+   "RevenuePct": 6.6
+  }
+ ]
+}

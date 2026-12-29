@@ -1,0 +1,141 @@
+{
+ "dataset": {
+  "cutoff": "2011-09-10",
+  "customers": 3364,
+  "bought_again": 1917,
+  "features": 13,
+  "layers": [
+   13,
+   32,
+   16,
+   8,
+   2
+  ],
+  "weights": 1130
+ },
+ "neural_network_ranking": [
+  {
+   "Group": 1,
+   "Customers": 337,
+   "BoughtAgain": 324,
+   "BoughtAgainPct": 96.1
+  },
+  {
+   "Group": 2,
+   "Customers": 337,
+   "BoughtAgain": 278,
+   "BoughtAgainPct": 82.5
+  },
+  {
+   "Group": 3,
+   "Customers": 337,
+   "BoughtAgain": 254,
+   "BoughtAgainPct": 75.4
+  },
+  {
+   "Group": 4,
+   "Customers": 337,
+   "BoughtAgain": 210,
+   "BoughtAgainPct": 62.3
+  },
+  {
+   "Group": 5,
+   "Customers": 336,
+   "BoughtAgain": 189,
+   "BoughtAgainPct": 56.3
+  },
+  {
+   "Group": 6,
+   "Customers": 336,
+   "BoughtAgain": 178,
+   "BoughtAgainPct": 53.0
+  },
+  {
+   "Group": 7,
+   "Customers": 336,
+   "BoughtAgain": 138,
+   "BoughtAgainPct": 41.1
+  },
+  {
+   "Group": 8,
+   "Customers": 336,
+   "BoughtAgain": 126,
+   "BoughtAgainPct": 37.5
+  },
+  {
+   "Group": 9,
+   "Customers": 336,
+   "BoughtAgain": 108,
+   "BoughtAgainPct": 32.1
+  },
+  {
+   "Group": 10,
+   "Customers": 336,
+   "BoughtAgain": 112,
+   "BoughtAgainPct": 33.3
+  }
+ ],
+ "model_comparison": [
+  {
+   "model": "Always predict will buy (baseline)",
+   "accuracy": 0.5696,
+   "precision": 0.5696,
+   "recall": 1.0,
+   "f1": 0.7257,
+   "auc": 0.5,
+   "auc_sd": 0.0
+  },
+  {
+   "model": "Logistic Regression",
+   "accuracy": 0.6818,
+   "precision": 0.7253,
+   "recall": 0.7121,
+   "f1": 0.718,
+   "auc": 0.7493,
+   "auc_sd": 0.026
+  },
+  {
+   "model": "Random Forest",
+   "accuracy": 0.6783,
+   "precision": 0.7263,
+   "recall": 0.6986,
+   "f1": 0.7119,
+   "auc": 0.7496,
+   "auc_sd": 0.026
+  },
+  {
+   "model": "Gradient Boosted Trees",
+   "accuracy": 0.6754,
+   "precision": 0.7248,
+   "recall": 0.6938,
+   "f1": 0.7086,
+   "auc": 0.7439,
+   "auc_sd": 0.0245
+  },
+  {
+   "model": "Neural Network",
+   "accuracy": 0.6806,
+   "precision": 0.7387,
+   "recall": 0.6811,
+   "f1": 0.708,
+   "auc": 0.7433,
+   "auc_sd": 0.0235
+  }
+ ],
+ "feature_importance": {
+  "ActiveMonths": 0.2215,
+  "Frequency": 0.1327,
+  "Monetary": 0.1194,
+  "DistinctProducts": 0.1018,
+  "Recency": 0.0843,
+  "Revenue90d": 0.0686,
+  "AvgGapDays": 0.0656,
+  "AvgBasketLines": 0.0523,
+  "AvgOrderValue": 0.0496,
+  "Tenure": 0.0471,
+  "Orders90d": 0.0306,
+  "Cancels": 0.0207,
+  "IsUK": 0.0058
+ },
+ "saved_model_gives_same_predictions": true
+}

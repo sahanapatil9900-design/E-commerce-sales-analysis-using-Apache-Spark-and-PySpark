@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dataset: downloaded by `python main.py download`
+data/*.csv
+data/*.part
+
+# Large generated files: rebuilt by `python main.py`
+output/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

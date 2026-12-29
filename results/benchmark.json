@@ -1,0 +1,53 @@
+{
+ "note": "Timings from the run used in the report: 2 CPU cores, 8 GB RAM, Ubuntu 24.04. Running the benchmark again replaces this file with your own timings.",
+ "timings": [
+  {
+   "cores": 2,
+   "rows": 519795,
+   "seconds": 0.89,
+   "million_rows_per_second": 0.58
+  },
+  {
+   "cores": 2,
+   "rows": 5197950,
+   "seconds": 2.68,
+   "million_rows_per_second": 1.94
+  },
+  {
+   "cores": 2,
+   "rows": 10395900,
+   "seconds": 3.68,
+   "million_rows_per_second": 2.82
+  },
+  {
+   "cores": 2,
+   "rows": 20791800,
+   "seconds": 6.38,
+   "million_rows_per_second": 3.26
+  },
+  {
+   "cores": 1,
+   "rows": 519795,
+   "seconds": 0.86,
+   "million_rows_per_second": 0.6
+  },
+  {
+   "cores": 1,
+   "rows": 5197950,
+   "seconds": 3.45,
+   "million_rows_per_second": 1.51
+  },
+  {
+   "cores": 1,
+   "rows": 10395900,
+   "seconds": 5.37,
+   "million_rows_per_second": 1.94
+  },
+  {
+   "cores": 1,
+   "rows": 20791800,
+   "seconds": 9.24,
+   "million_rows_per_second": 2.25
+  }
+ ]
+}
